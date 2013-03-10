@@ -11,7 +11,7 @@ You should have received a copy of the GNU Lesser General Public License along w
 --------------------------------------------- -->
 
 <!-- READ THIS: in order to work with this file better you should probably install the Mylyn Eclipse plugin (which includes WikiText). -->
-''This file is in mediawiki [[https://www.mediawiki.org/wiki/Help:Formatting|syntax]]''
+''This file is in mediawiki [https://www.mediawiki.org/wiki/Help:Formatting syntax]''
 
 This file lists things that need to be done in the project, in the future.
 

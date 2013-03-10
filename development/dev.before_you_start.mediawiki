@@ -9,7 +9,7 @@ tATAmI-PC is distributed in the hope that it will be useful, but WITHOUT ANY WAR
 
 You should have received a copy of the GNU Lesser General Public License along with tATAmI-PC.  If not, see <http://www.gnu.org/licenses/>.
 --------------------------------------------- -->
-''This file is in mediawiki [[https://www.mediawiki.org/wiki/Help:Formatting|syntax]]''
+''This file is in mediawiki [https://www.mediawiki.org/wiki/Help:Formatting syntax]''
 
 = Before you start developing =
 
@@ -19,14 +19,14 @@ You should have received a copy of the GNU Lesser General Public License along w
 For an agreeable development experience, it would be best for all contributors to use the same development environment. This is composed of:
 
 * The Eclipse IDE, at the latest stable/release version 
-* Eclipse Mylyn [[http://download.eclipse.org/mylyn/releases/latest|Update site]] [[http://www.eclipse.org/mylyn/downloads/|Web page]].
+* Eclipse Mylyn [http://download.eclipse.org/mylyn/releases/latest Update site] [http://www.eclipse.org/mylyn/downloads/ Web page].
 ** including WikiText.
-* EGit - the plugin for Git [[http://download.eclipse.org/egit/updates|Update site]] [[http://www.eclipse.org/egit/download/|Web page]].
-* Copyright Wizard - utility to place licenses in files [[http://www.wdev91.com/update/|Update site]] [[http://www.wdev91.com/?p=cpw_ins|Web page]].
-* <nowiki>[recommended]</nowiki> A word wrap plugin - e.g. Wclipse Word-Wrap [[http://ahtik.com/eclipse-update/|Update site]] [[http://ahtik.com/blog/projects/eclipse-word-wrap/|Web site]].
+* EGit - the plugin for Git [http://download.eclipse.org/egit/updates Update site] [http://www.eclipse.org/egit/download/ Web page].
+* Copyright Wizard - utility to place licenses in files [http://www.wdev91.com/update/ Update site] [http://www.wdev91.com/?p=cpw_ins Web page].
+* <nowiki>[recommended]</nowiki> A word wrap plugin - e.g. Wclipse Word-Wrap [http://ahtik.com/eclipse-update/ Update site] [http://ahtik.com/blog/projects/eclipse-word-wrap/ Web site].
 ** This is handy (especially for non-source files) until Eclipse solves the problem.
-* <nowiki>[optional]</nowiki> ObjectAid - for viewing and creating UML diagrams [[http://www.objectaid.com/update|Update site]] [[http://www.objectaid.com/installation|Web page]].
-* <nowiki>[optional]</nowiki> The ADT plugin for Eclipse, for contributors to the tATAmI-Android project [[https://dl-ssl.google.com/android/eclipse/|Update site]][[http://developer.android.com/tools/sdk/eclipse-adt.html|Web page]].
+* <nowiki>[optional]</nowiki> ObjectAid - for viewing and creating UML diagrams [http://www.objectaid.com/update Update site] [http://www.objectaid.com/installation Web page].
+* <nowiki>[optional]</nowiki> The ADT plugin for Eclipse, for contributors to the tATAmI-Android project [https://dl-ssl.google.com/android/eclipse/ Update site][http://developer.android.com/tools/sdk/eclipse-adt.html Web page].
 * <nowiki>[recommended]</nowiki> Git (for functionality not covered yet by EGit and used in some script files).
 
 
@@ -43,7 +43,7 @@ Before making the configurations, be sure to have restarted Eclipse after the in
 
 === Git / EGit ===
 
-* Add you private keys [[http://wiki.eclipse.org/EGit/User_Guide/Remote#Eclipse_SSH_Configuration]].
+* Add you private keys [http://wiki.eclipse.org/EGit/User_Guide/Remote#Eclipse_SSH_Configuration (See here how)].
 * Customize your Git Repositories Exploring Perspective (Eclipse -> Window -> Open Perspective -> Other) and add useful views to your working perspective (like Git Repositories, Git Staging, History).
 * Add your committer name and email in the Git configuration:
 ** Go to Eclipse Preferences -> Git -> Configuration.
@@ -55,7 +55,7 @@ Before making the configurations, be sure to have restarted Eclipse after the in
 
 * Configure in Eclipse Preferences -> General -> Copyright:
 ** Add -> Choose a label
-** License text: put in the license text at [[http://www.gnu.org/licenses/lgpl.html]] (but it is '''strongly recommended''' that you never re-generate the COPYING file in the project - leave that to the project maintainers). 
+** License text: put in the license text [http://www.gnu.org/licenses/lgpl.html here] (but it is '''strongly recommended''' that you never re-generate the COPYING file in the project - leave that to the project maintainers). 
 ** Header text:
 <code>
 Copyright (C) ${year} ${owner}.

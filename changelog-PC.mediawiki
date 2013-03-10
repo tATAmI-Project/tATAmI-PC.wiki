@@ -12,7 +12,7 @@ You should have received a copy of the GNU Lesser General Public License along w
 
 = The changelog =
 
-''This file is in mediawiki [[https://www.mediawiki.org/wiki/Help:Formatting|syntax]]''<br/>
+''This file is in mediawiki [https://www.mediawiki.org/wiki/Help:Formatting syntax]''<br/>
 
 ''There are templates for new commits at the end of the file.''
 
