@@ -27,7 +27,7 @@ For an agreeable development experience, it would be best for all contributors t
 ** This is handy (especially for non-source files) until Eclipse solves the problem.
 * <nowiki>[optional]</nowiki> ObjectAid - for viewing and creating UML diagrams [http://www.objectaid.com/update Update site] [http://www.objectaid.com/installation Web page].
 * <nowiki>[optional]</nowiki> The ADT plugin for Eclipse, for contributors to the tATAmI-Android project [https://dl-ssl.google.com/android/eclipse/ Update site][http://developer.android.com/tools/sdk/eclipse-adt.html Web page].
-* <nowiki>[recommended]</nowiki> Git (for functionality not covered yet by EGit and used in some script files).
+* <nowiki>[recommended]</nowiki> Git (for functionality not covered yet by EGit and used in some script files). Get Git from [http://git-scm.com/downloads the official site]. Install Git so that it can be run from the command prompt. If on Windows, install with the option 'Checkout Windows-style, commit Unix style line endings'.
 
 
 == Configurations ==
