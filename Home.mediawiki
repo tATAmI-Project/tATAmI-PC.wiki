@@ -16,7 +16,8 @@
 
 == Development ==
 
-[[dev.home | Developers: go here]].
+* [[dev.home | Developers: go here]].
+* [https://github.com/andreiolaru-ro/net.xqhs/wiki general git information]  (on the <tt>net.xqhs</tt> wiki)
 
 
 == Usage ==
