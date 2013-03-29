@@ -63,7 +63,7 @@ Using the emulator:
 * Running
 ** (clear Android console and logcat contents)
 ** launch the virtual device (using AVD manager)
-** run tATAmI-Android/run.bat
+** run tATAmI-Android/forward-port.bat
 ** run Boot as Java Application (no arguments)
 ** run tATAmI-Android as Android Application
 ***  Host: IP of the main platform in the local network -> Use
