@@ -17,6 +17,9 @@ You should have received a copy of the GNU Lesser General Public License along w
 ''There are templates for new commits at the end of the file.''
 
 
+==== 03.06.2013 Java 6 (andreiolaru) ====
+* Configured Java 6 for both projects (-PC and -Android). See [[dev.before_you_start]] for configurations.
+
 ==== 17.01.2013 Merge & repair (andreiolaru & Tudor Benea) ====
 * Merged repair_android into master
 * Fixed a bug with knowledge management; removed System.out calls from Log.
