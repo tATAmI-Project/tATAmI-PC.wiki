@@ -37,6 +37,7 @@ Before making the configurations, be sure to have restarted Eclipse after the in
 === Eclipse ===
 
 * In order to correctly author classes, edit the file <tt>eclipse.ini</tt> in your Eclipse installation directory, and add the line <br/><code>-Duser.name=''Your Name''</code>.
+* As Android development needs Java 6, both the -Android and the -PC projects use Java 6. You need to have JDK 6 installed, and add it in Eclipse Preferences -> Java -> Installed JREs, under the name '''jre6'''
 * Configure the Eclipse auto formatter. Code may come formatted otherwise than you like it (including your own code that was written/reviewed by someone else). Use the auto formatter to format it the way you like to see it. Configure it in Eclipse Preferences -> Java -> Code style -> Formatter.
 * Configure the console to not limit the output size (there will be a lot of output) in Eclipse Preferences -> Run/Debug -> Console.
 
