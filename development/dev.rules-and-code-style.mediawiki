@@ -68,7 +68,7 @@ In Eclipse, activate ALL warnings, except for "Unqualified access", "Non-externa
 
 === 10. ACCESS QUALIFIERS ===
 
-Make appropriate use of public, protected and private (see [4]) - not all members should be public. Don't make member objects public. Also be careful with static and final. 
+Make appropriate use of public, protected and private (see [4]) - not all members should be public. Don't make member fields public. Also be careful with static and final. 
 
 
 
