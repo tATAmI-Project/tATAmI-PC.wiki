@@ -20,8 +20,8 @@ Use comments. All comments, strings, and identifiers should be written in Englis
 
 For classes and class members (functions or objects) use JavaDoc [1]. A quick tutorial here [2] or just search Google.
 
-Also, respect the the Java Naming Conventions [5]: lower case package names, upper CamelCase class/interface names, lower CamelCase method/field names, upper case constant names. 
- 
+Also, respect the the Java Naming Conventions [5]: lower case package names, upper CamelCase class/interface names, lower CamelCase method/field names, upper case constant names.
+
 === 3. FORMATTING === 
 
 Learn to use the automatic formatter in Eclipse so that you can quickly reformat the source according to your preferences.
@@ -34,9 +34,9 @@ Conversely, write only code that can be autoformatted by Eclipse. Don't manually
 
 Always comment when committing. Just say what small or big changes you have done. Spellcheck your comments.
 
-Add the comments to the [[changelog-PC]], and to the commit message.
+It would be best if one commit should correspond to one bug / one issue / one thing to do. Commit often.
 
-It would be best if one commit should correspond to one bug / one issue / one thing to do. Commit often.  
+Remember to push!
 
 === 5. LIBRARIES === 
 
