@@ -4,8 +4,11 @@
 
 == About this project ==
 
-// TODO
+* the goal of the project is to be a flexible platform for the development, deployment, simulation, visualization and control of multi-agent systems, especially with a focus on AmI applications.
 
+* the project is strongly related to the [http://aimas.cs.pub.ro/amicity AmIciTy initiative]
+
+* the current release (on the master branch) is a Jade-based multi-agent system that allows for the easy deployment of multi-agent systems on several machines. Simulation and visualizaton tools are available. Agents can be described using the S-CLAIM agent-programming language.
 
 == Project progress ==
 
