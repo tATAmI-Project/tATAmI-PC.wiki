@@ -12,8 +12,11 @@
 
 == Project progress ==
 
+* meetings with [[dev.cosmin_m | Cosmin M.]]
+
+=== Older pages ===
 * [[changelog-PC | changelog]] for the -PC project.
-* [[project-plan | future developments of the project]]
+* [[project-plan | future developments of the project]] (Mat 2013, regarding tATAmI-1)
 * the old [[issues-bugs-comments]] file - to be replaced by the issue tracker.
 
 
