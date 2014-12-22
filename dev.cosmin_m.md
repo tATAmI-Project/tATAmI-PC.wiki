@@ -1,0 +1,12 @@
+## Research target for semester 1
+
+* local network communication
+ * tatami.centralized.CentralizedPlatform -- uses a centralized WebSocket server
+  * the server machine is identified by not having `mainHost` configured in the scenario `config` element
+  * other machines have scenario files in which `mainHost` is specified
+ * communication is done using tatami.centralized.WebSocketMessagingComponent
+ * scenarios should be placed in scenario.examples.centralized
+
+* [maybe] deployment of the platform on Android
+ * use the same sources for core classes on both projects
+ * the CentralizedPlatform only runs as client on the Android implementation
