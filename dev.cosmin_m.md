@@ -1,3 +1,12 @@
+## Research target for semester 2
+
+* [local] network communication
+ * have a working web socket messaging structure
+  * works on multiple machines
+* deployment on Android
+* deployment in AmILab
+
+
 ## Research target for semester 1
 
 * local network communication
