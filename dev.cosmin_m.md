@@ -5,6 +5,7 @@
   * works on multiple machines
 * deployment on Android
 * deployment in AmILab
+* alternate: HTML5-based Agent GUI for both PC & Android
 
 
 ## Research target for semester 1
