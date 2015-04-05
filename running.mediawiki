@@ -14,9 +14,9 @@ You should have received a copy of the GNU Lesser General Public License along w
 === Running a single-machine setup ===
 
 
-Run simulation.Boot.java as a Java application.
+Run tatami.simulation.Boot.java as a Java application.
 
-The scenario and other settings are placed in simulation.BootSettings.java
+The scenario and other settings are placed in tatami.simulation.BootSettings.java
 
 Useful scenarios are the ones in scenarios/examples
 
@@ -25,27 +25,23 @@ Useful scenarios are the ones in scenarios/examples
 
 === Running a distributed setup (using 2 PCs) ===
 
-Example: running scenario/phase2 on 2 machines - MachineA (with main container, IP-A, port-A) and MachineB (IP-B, port-B):
+Example: running scenario/examples/simpleScenarioF on 2 (or more) machines - MachineA (with main container, IP-A, port-A) and MachineB (IP-B, port-B):
 (Commands ran from the project's root directory)
 
 MachineA:
 * Windows:
- java -cp bin:lib/log4j-1.2.16.jar:lib/jade.jar simulation.Boot scenario/phase2/scenarioAdministration-distributed.xml null -1 IP-A port-A
+ java -cp bin;libs/log4j-1.2.16.jar;libs/jade.jar tatami.simulation.Boot scenario/examples/simpleScenarioF/scenario-distributed.xml null -1 IP-A port-A
 
 * Linux:
- java -cp bin;lib/log4j-1.2.16.jar;lib/jade.jar simulation.Boot scenario/phase2/scenarioAdministration-distributed.xml null -1 IP-A port-A
-
+ java -cp bin:libs/log4j-1.2.16.jar:libs/jade.jar tatami.simulation.Boot scenario/examples/simpleScenarioF/scenario-distributed.xml null -1 IP-A port-A
 
 
 MachineB:
 * Windows:
- java -cp bin:lib/log4j-1.2.16.jar:lib/jade.jar simulation.Boot scenario/phase2/scenarioRoom-distributed.xml IP-A port-A IP-B port-B
+ java -cp bin;lib/log4j-1.2.16.jar;lib/jade.jar tatami.simulation.Boot scenario/examples/simpleScenarioF/scenario-distributed-Secondary.xml IP-A port-A IP-B port-B
 
 * Linux
- java -cp bin;lib/log4j-1.2.16.jar;lib/jade.jar simulation.Boot scenario/phase2/scenarioRoom-distributed.xml IP-A port-A IP-B port-B
- 
-
-
+ java -cp bin:lib/log4j-1.2.16.jar:lib/jade.jar tatami.simulation.Boot scenario/examples/simpleScenarioF/scenario-distributed-Secondary.xml IP-A port-A IP-B port-B
 
 
 === Running / testing the Android Client ===
