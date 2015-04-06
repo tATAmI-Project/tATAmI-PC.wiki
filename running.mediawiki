@@ -35,6 +35,8 @@ MachineA:
 * Linux:
  java -cp bin:libs/log4j-1.2.16.jar:libs/jade.jar tatami.simulation.Boot scenario/examples/simpleScenarioF/scenario-distributed.xml null -1 IP-A port-A
 
+* or using the jar:
+ java -jar tATAmI.jar scenario/examples/simpleScenarioF/scenario-distributed.xml null -1 IP-A port-A
 
 MachineB:
 * Windows:
@@ -42,6 +44,9 @@ MachineB:
 
 * Linux
  java -cp bin:lib/log4j-1.2.16.jar:lib/jade.jar tatami.simulation.Boot scenario/examples/simpleScenarioF/scenario-distributed-Secondary.xml IP-A port-A IP-B port-B
+
+* or using the jar:
+ java -jar tATAmI.jar scenario/examples/simpleScenarioF/scenario-distributed-Secondary.xml IP-A port-A IP-B port-B
 
 
 === Running / testing the Android Client ===
