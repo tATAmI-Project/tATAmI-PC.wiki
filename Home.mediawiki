@@ -13,6 +13,7 @@
 == Project progress ==
 
 * meetings with [[dev.cosmin_m | Cosmin M.]]
+* meetings with [[dev.master_gc | Gabriela and Cristina V.]]
 
 === Older pages ===
 * [[changelog-PC | changelog]] for the -PC project.
