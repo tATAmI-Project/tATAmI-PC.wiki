@@ -1,5 +1,3 @@
-# Meetings with Cosmin M.
-
 ## Research target for semester 2
 
 * [local] network communication
