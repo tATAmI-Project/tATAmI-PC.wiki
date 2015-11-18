@@ -1,6 +1,7 @@
 ### Meeting 18.11.15
 
 * send MAS communication study document with references attached, as Word (or otherwise editable)
+* make the commit (see adding public key to github, add private key in Eclipse (Prefferences -> SSH)
 
 ### Meeting 30.10.15
 
