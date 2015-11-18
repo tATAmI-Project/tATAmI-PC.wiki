@@ -1,10 +1,16 @@
+### Meeting 18.11.15
+
+* send MAS communication study document with references attached, as Word (or otherwise editable)
+
 ### Meeting 30.10.15
 
 * evaluate tATAmI code
   * link https://github.com/tATAmI-Project/tATAmI-PC/tree/tATAmI-2/master
   * branch: tATAmI-2/master
-  * run with (errors in some packages are ok) tatami.simulation.Boot
-  * see especially CompositeAgent, AgentComponent, messaging package, messaging implementation for websockets
+  * run with (errors in some packages are ok) tatami.simulation.Boot, then "Create Agents", then "and Start"
+    * scenario name is set in BootDefaultArguments
+    * run with simpleScenarioE-tATAmI2.xml and simpleScenarioE-tATAmI2-jade.xml
+  * see especially CompositeAgent, AgentComponent, messaging package, messaging implementation for websockets (WebSocketMessagingComponent, WebSocketMessagingPlatform), maybe messaging component for Jade (JadeMessagingComponent, JadePlatformLoader)
   * see paper sent by email
 
 ### Meeting 15.10.15
