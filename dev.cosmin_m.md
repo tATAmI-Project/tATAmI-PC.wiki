@@ -1,3 +1,7 @@
+## Semester 3
+
+* **2 dec:** working mobility between two hosts (no file saving).
+
 ## Research target for semester 2
 
 * [local] network communication
